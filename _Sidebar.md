@@ -1,7 +1,7 @@
-# [ホーム](Home.md)
+# [ホーム](Home)
 
 # 配信者ガイド
-- [配信を始めるには](broadcast_intro.md)
+- [配信を始めるには](broadcast_intro)
 
 
 # 視聴者ガイド
