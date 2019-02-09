@@ -4,7 +4,7 @@
 
 # 配信者ガイド
 - [配信を始めるには](broadcast_intro)
-
+- [コメビュについて](broadcast_commentviewer)
 
 # 視聴者ガイド
 
