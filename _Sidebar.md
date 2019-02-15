@@ -7,5 +7,6 @@
 - [コメビュについて](broadcast_commentviewer)
 
 # 視聴者ガイド
+- [コメントハイライト](listener_ch)
 
 # 開発ガイド
