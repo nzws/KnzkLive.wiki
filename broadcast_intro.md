@@ -67,3 +67,11 @@ KnzkLiveの配信には下記が必要です。
 
 xSplit持ってない(誰かスクショください)
 
+#### 4. 配信を開始する
+
+![Imgur](https://i.imgur.com/mB6Ar6l.png)
+
+- 「配信開始投稿」 https://knzk.me/@KnzkLiveNotification で配信開始を投稿します。公開範囲を指定できます。
+- 「KnzkAppにプッシュ通知する」 (配信開始投稿が無しの場合は無効)通知を有効にしているKnzkAppに通知します。
+
+これらを設定したら、配信を開始をクリックすると開始できます。
