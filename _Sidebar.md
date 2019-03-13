@@ -8,5 +8,6 @@
 
 # 視聴者ガイド
 - [コメントハイライト](listener_ch)
+- [FAQ (視聴者向け)](listener_faq)
 
 # 開発ガイド
